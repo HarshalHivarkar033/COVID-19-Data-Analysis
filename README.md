@@ -1,0 +1,3 @@
+COVID-19 Insights Through Graphical Analysis
+This notebook provides visual insights into the COVID-19 pandemic. By leveraging real-world data and applying Python-based visualization techniques, the project helps researchers and learners better understand the impact, spread, and progression of the virus.
+The analysis includes trend exploration, case comparisons, and clear graphical representations to make complex data more accessible. It is designed not only to showcase the power of data visualization in understanding real-world problems but also to serve as a practical resource for anyone interested in data science, public health analytics, or exploratory data analysis.
